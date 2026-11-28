@@ -69,7 +69,7 @@ const Hero = () => (
             className="mt-6 text-lg text-gray-300 leading-relaxed max-w-lg"
           >
             Battery Consumable Solutions — your trusted supplier. High-performance
-            materials and equipment for cutting-edge battery research and development.
+            materials and equipment for cutting-edges battery research and development.
           </motion.p>
 
           <motion.div
