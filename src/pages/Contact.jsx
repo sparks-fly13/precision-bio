@@ -146,7 +146,7 @@ const Contact = () => {
               Contact Us
             </h1>
             <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-              Have questions about our products? Need a custom quote? We'd love to
+              Have questions about our product? Need a custom quote? We'd love to
               hear from you. Reach out and our team will respond promptly.
             </p>
           </motion.div>
